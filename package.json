@@ -11,10 +11,13 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.2.1",
+    "gsap": "^3.12.5",
+    "lucide-react": "^0.468.0",
     "motion": "^12.38.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-hot-toast": "^2.6.0",
+    "react-router-dom": "^6.28.2",
     "tailwind": "^4.0.0"
   },
   "devDependencies": {
